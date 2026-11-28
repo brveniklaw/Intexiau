@@ -5,6 +5,12 @@
 <title>City AI Guide: Florida city AI policy toolkit | IntexiaU Institute</title>
 <meta name="description" content="A Florida-ready AI policy toolkit for city and county staff, a free self-assessment, staff training badges and a path to a city AI Innovation Center, from IntexiaU Institute.">
 <link rel="canonical" href="https://institute.intexiau.com/cities-ai">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IntexiaU Institute">
+<meta property="og:title" content="City AI Guide: Florida city AI policy toolkit">
+<meta property="og:description" content="A Florida-ready AI policy toolkit for city and county staff, a free self-assessment and staff training badges, from IntexiaU Institute.">
+<meta property="og:url" content="https://institute.intexiau.com/cities-ai">
+<meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"EducationalOrganization","@id":"https://institute.intexiau.com/#org","name":"IntexiaU Institute and Innovation Center","url":"https://institute.intexiau.com/","logo":"https://institute.intexiau.com/assets/logo-1.jpg","parentOrganization":{"@type":"Organization","name":"IntexiaU Corp","url":"https://www.intexiau.com/"}},{"@type":"WebPage","@id":"https://institute.intexiau.com/cities-ai#page","url":"https://institute.intexiau.com/cities-ai","name":"City AI Guide","description":"A Florida-ready AI policy toolkit for city and county staff, a free self-assessment, staff training badges and a path to a city AI Innovation Center, from IntexiaU Institute.","inLanguage":"en","publisher":{"@id":"https://institute.intexiau.com/#org"},"about":{"@type":"State","name":"Florida"},"areaServed":{"@type":"State","name":"Florida"},"potentialAction":{"@type":"Action","name":"Start the self-assessment","target":{"@type":"EntryPoint","urlTemplate":"https://institute.intexiau.com/cities-ai#self-assessment"}}}]}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -577,23 +583,23 @@ const ELEMENTS=[
  [12,"Telling residents which AI tools the city uses, and how to comment",0]
 ];
 const DOCS=[
- ["Model staff AI use policy","A policy the manager can issue or the commission can adopt, covering all twelve areas.","1 to 12"],
- ["AI use inventory worksheet","A department-by-department list of AI tools and AI features already in use.","1, 2, 12"],
- ["Public records and Sunshine guide for AI","What to keep, what to delete, and how to avoid an accidental quorum.","3 to 6"],
- ["Vendor and contract checklist","Model clauses on public records, data use, logging, shutoff and incident notice.","6 to 8"],
- ["Resident notice and engagement kit","A plain FAQ, a public comment period and an open house format.","9, 10, 12"],
- ["Rollout checklist and timeline","Steps from inventory to adoption, training and the accessibility deadline.","1, 10, 11"]
+ ["Model staff AI use policy","A policy the manager can issue or the commission can adopt, covering all twelve areas.","1 to 12","city-model-staff-ai-use-policy"],
+ ["AI use inventory worksheet","A department-by-department list of AI tools and AI features already in use.","1, 2, 12","city-ai-use-inventory-worksheet"],
+ ["Public records and Sunshine guide for AI","What to keep, what to delete, and how to avoid an accidental quorum.","3 to 6","city-public-records-and-sunshine-guide"],
+ ["Vendor and contract checklist","Model clauses on public records, data use, logging, shutoff and incident notice.","6 to 8","city-vendor-and-contract-checklist"],
+ ["Resident notice and engagement kit","A chatbot notice, a plain FAQ, a public comment period and an open house format.","9, 10, 12","city-resident-notice-and-engagement-kit"],
+ ["Rollout checklist and timeline","Steps from inventory to adoption, training and the accessibility deadline.","1, 10, 11","city-rollout-checklist-and-timeline"]
 ];
 $("#els").innerHTML=ELEMENTS.map(([n,t,nw])=>`<div class="el${nw?" new":""}"><span class="num">${n}</span><span>${esc(t)}</span></div>`).join("");
-$("#docs").innerHTML=DOCS.map(([t,d,e],i)=>`<div class="doc"><p class="eyebrow">Piece ${i+1}</p><h3>${esc(t)}</h3><p style="color:var(--muted)">${esc(d)}</p><div class="meta"><span class="tag">Areas ${esc(e)}</span><span class="tag">Draft in progress</span></div></div>`).join("");
+$("#docs").innerHTML=DOCS.map(([t,d,e,f],i)=>`<div class="doc"><p class="eyebrow">Piece ${i+1}</p><h3>${esc(t)}</h3><p style="color:var(--muted)">${esc(d)}</p><div class="meta"><span class="tag">Areas ${esc(e)}</span></div><div class="btns"><a class="btn" href="/cities-ai/toolkit/${f}.docx" download>Word</a><a class="btn" href="/cities-ai/toolkit/${f}.pdf" target="_blank" rel="noopener">PDF</a></div></div>`).join("");
 
 const RPATH=[
  ["Step 1: Everyday AI skills","AI for Everyone: 30 days, about 25 minutes a day. Safety, scams, writing, money, learning and work.","https://academy.intexiau.com/programs/community-ai","See AI for Everyone"],
  ["Step 2: AI for your work","Workforce AI if you work for an employer, or Founder AI if you want to start or grow a business.","https://academy.intexiau.com/programs/workforce-ai","See Workforce AI"],
- ["Step 3: Write your plan","Economic Authorship: a short assessment of your skills and goals, then a plan for your next job or business that you write yourself, with AI coaches to help.","",""],
+ ["Step 3: Write your plan","Take what you learned in steps 1 and 2 and write a short plan for your next job or business: your skills, your goal and the first three things you will do. Write it yourself, and use AI to check it.","",""],
  ["Step 4: Connect locally","Bring your plan to your local career center, state college or small business center for training, funding and job leads.","",""]
 ];
-$("#rpath").innerHTML=RPATH.map(([h,p,u,l])=>`<div class="jstep"><h3>${esc(h)}</h3><p>${esc(p)}</p>${u?`<div class="cta"><a href="${esc(u)}">${esc(l)}</a></div>`:`<p class="cite">Coming with the city pilot</p>`}</div>`).join("");
+$("#rpath").innerHTML=RPATH.map(([h,p,u,l])=>`<div class="jstep"><h3>${esc(h)}</h3><p>${esc(p)}</p>${u?`<div class="cta"><a href="${esc(u)}">${esc(l)}</a></div>`:""}</div>`).join("");
 
 const LEDGERS=[
  ["Delegation: what do you hand to AI?","List the tasks in your business by hour. Mark which AI could draft, which it could do with your check, and which stay with you or your staff."],
@@ -616,7 +622,7 @@ const BADGES=[
  ["Resident-Facing AI","Chatbots, accessibility, disclosure and human review.","Communications and IT","30 min"],
  ["Supervising AI in Your Department","Human review, records, incidents and training your team.","Managers","30 min"]
 ];
-$("#badgelist").innerHTML=BADGES.map(([t,d,w,m],i)=>`<div class="doc"><svg class="badge-seal" viewBox="0 0 64 64" aria-hidden="true"><circle class="core" cx="32" cy="32" r="26"/><circle class="ring" cx="32" cy="32" r="30"/><circle class="ring" cx="32" cy="32" r="22" stroke-dasharray="2 3"/><text x="32" y="37" text-anchor="middle" font-size="14">${i+1}</text></svg><p class="eyebrow">Badge</p><h3>${esc(t)}</h3><p style="color:var(--muted)">${esc(d)}</p><div class="meta"><span class="tag">${esc(w)}</span><span class="tag">${esc(m)}</span><span class="tag">Module in development</span></div></div>`).join("");
+$("#badgelist").innerHTML=BADGES.map(([t,d,w,m],i)=>`<div class="doc"><svg class="badge-seal" viewBox="0 0 64 64" aria-hidden="true"><circle class="core" cx="32" cy="32" r="26"/><circle class="ring" cx="32" cy="32" r="30"/><circle class="ring" cx="32" cy="32" r="22" stroke-dasharray="2 3"/><text x="32" y="37" text-anchor="middle" font-size="14">${i+1}</text></svg><p class="eyebrow">Badge</p><h3>${esc(t)}</h3><p style="color:var(--muted)">${esc(d)}</p><div class="meta"><span class="tag">${esc(w)}</span><span class="tag">${esc(m)}</span></div><div class="btns"><a class="btn" href="/cities-ai/badges/#c${i+1}">Start module</a></div></div>`).join("");
 
 const COURSES=[
  ["AI for Everyone","Residents","Everyday AI: safety, scams, writing, money, learning and work.","30 days, about 25 min a day","community-ai"],
