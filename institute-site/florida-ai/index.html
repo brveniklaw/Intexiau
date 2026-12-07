@@ -146,6 +146,10 @@ h1,h2.view-title{font-weight:700}
 .hero-cta .gold{background:var(--gold);color:#0f2740}
 .hero-cta .ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
 .hero-cta a:hover,.hero-cta a:focus-visible{filter:brightness(1.08);outline:2px solid var(--gold2);outline-offset:2px}
+.hero-video{margin:2px 0 0;max-width:600px;width:100%;position:relative;z-index:1}
+.hero-video video{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:14px;background:#0a1826;box-shadow:0 0 0 1px rgba(217,173,78,.4)}
+.hero-video figcaption{margin:8px 0 0;font-size:12px;line-height:1.4;color:rgba(205,216,227,.72)}
+
 .door{border-radius:14px;border-top:4px solid var(--gold);box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s,border-color .15s}
 .door:hover,.door:focus-visible{transform:translateY(-2px);border-color:var(--gold);border-top-color:var(--gold)}
 .door .ic{width:40px;height:40px;border-radius:10px;background:var(--cream);display:grid;place-items:center;color:var(--citrus)}
@@ -294,6 +298,12 @@ nav a{white-space:nowrap;font-size:14.5px;padding:6px 8px;flex:none}
     <p class="eyebrow">K-12, state college and university AI rules</p>
     <h1>Florida's AI classroom rules, <em>in plain language.</em></h1>
     <p class="lede">Florida now requires school districts, charter schools, state colleges and state universities to adopt AI policies. Here is what that means for families, what schools and colleges need in place, and short trainings for the staff who carry it out.</p>
+    <figure class="hero-video">
+      <video controls playsinline preload="metadata" width="1080" height="1080" poster="/florida-ai/video/florida-ai-classroom-guide-18s-poster.jpg" title="Florida AI Classroom Guide, an 18-second introduction" aria-label="Florida AI Classroom Guide, an 18-second introduction">
+        <source src="/florida-ai/video/florida-ai-classroom-guide-18s.mp4" type="video/mp4">
+      </video>
+      <figcaption>Music: "Wholesome" by Kevin MacLeod (incompetech.com), CC BY 4.0</figcaption>
+    </figure>
     <div class="hero-cta"><a class="gold" href="#districts">Open the district toolkit</a><a class="ghost" href="#parents">Read the parent guide</a></div>
   </div>
   <div class="doors">
