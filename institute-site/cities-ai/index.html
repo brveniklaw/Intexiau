@@ -439,7 +439,7 @@ nav a{white-space:nowrap;font-size:14.5px;padding:6px 8px;flex:none}
   <div class="panel"><h3>Already laid off?</h3><span>Your local CareerSource career center runs federally funded services for dislocated workers, including job search help and training. Federal guidance now lets that funding cover AI skills. Ask them what you qualify for.</span></div>
   <div class="panel"><h3>Not sure where to start?</h3><span>Compare all seven courses side by side. <a href="#courses">Browse the courses</a>.</span></div>
   <div class="panel"><h3>Cities and counties</h3><span>Your city can sponsor this path for residents and host sessions at libraries and community centers. <a href="#partner">See partnership options</a>.</span></div>
-  <p class="notice">Badges and certificates show completed training. They are not college credit, a degree or a professional license.</p>
+  <p class="notice">Badges show completed training. They are not college credit, a degree or a professional license.</p>
 </div></section>
 
 <!-- BUSINESS -->
@@ -503,7 +503,7 @@ nav a{white-space:nowrap;font-size:14.5px;padding:6px 8px;flex:none}
   <div class="stack" style="gap:14px"><h3>How a partnership grows</h3><div class="ladder">
     <div class="step free"><span class="pill">Free</span><h3>Toolkit</h3><p>Policy templates, records guidance and checklists.</p></div>
     <div class="step free"><span class="pill">Free</span><h3>Readiness review</h3><p>A short look at where your policy, records practice and tools stand.</p></div>
-    <div class="step"><h3>City pilot</h3><p>Policy rollout with a resident and small business cohort.</p></div>
+    <div class="step"><h3>Starter rollout</h3><p>Start with a small group of residents and local businesses, then grow the program.</p></div>
     <div class="step"><h3>Training and buildout</h3><p>Staff badges, Board-Ready AI for the commission, and resident and business course cohorts.</p></div>
     <div class="step"><h3>AI Innovation Center</h3><p>A permanent home for resident, founder and business programs.</p></div>
   </div></div>
@@ -560,9 +560,9 @@ nav a{white-space:nowrap;font-size:14.5px;padding:6px 8px;flex:none}
 
 <script>
 {
-// Set the pilot city here once Andrea picks it. Empty shows "to be announced".
+// Set the pilot city here once Andrea picks it. While empty, any [data-pilot] element stays hidden.
 const PILOT="";
-document.querySelectorAll("[data-pilot]").forEach(e=>e.textContent=PILOT||"to be announced");
+document.querySelectorAll("[data-pilot]").forEach(e=>{if(PILOT){e.textContent=PILOT;}else{e.hidden=true;}});
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
