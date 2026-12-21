@@ -230,7 +230,8 @@
     [data-m=nav] { order: 3; width: 100%; margin-left: 0 !important; gap: 20px !important; overflow-x: auto; white-space: nowrap; scrollbar-width: none; padding-bottom: 2px; }
     [data-m=nav]::-webkit-scrollbar { display: none; }
     [data-m=herogrid] { grid-template-columns: 1fr !important; gap: 8px !important; padding: 44px 20px 56px !important; }
-    [data-m=herostack] { height: 360px !important; }
+    [data-m=herostack] { height: 390px !important; margin-top: 28px; }
+    [data-m=herocards] { transform: scale(.8); }
     [data-m=scroll] { display: none !important; }
     [data-m=pad] { padding-top: 68px !important; padding-bottom: 68px !important; padding-left: 20px !important; padding-right: 20px !important; }
     [data-m=stack] { grid-template-columns: 1fr !important; gap: 24px !important; }
@@ -320,7 +321,7 @@ window.__bgResolve = function (u) {
         </div>
       </div>
       <div data-m="herostack" style="position:relative;height:452px;display:flex;align-items:center;justify-content:center;perspective:1500px">
-        <div onmouseenter="{{ pauseHero }}" onmouseleave="{{ resumeHero }}" style="position:relative;width:min(324px,86%);height:404px;transform-style:preserve-3d">
+        <div data-m="herocards" onmouseenter="{{ pauseHero }}" onmouseleave="{{ resumeHero }}" style="position:relative;width:min(324px,86%);height:404px;transform-style:preserve-3d">
           <sc-for list="{{ heroLogos }}" as="l" hint-placeholder-count="5">
             <div style="{{ l.style }}">
               <div style="width:100%;height:100%;border-radius:26px;overflow:hidden;background:{{ l.bg }};border:1px solid rgba(255,255,255,0.16);box-shadow:0 40px 80px -30px rgba(0,0,0,0.7);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 26px;box-sizing:border-box">
